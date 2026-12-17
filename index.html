@@ -82,6 +82,11 @@
   ul { margin: 2px 0 14px; padding-left: 20px; }
   li { margin-bottom: 4px; }
 
+  /* News */
+  .news { list-style: none; padding-left: 0; margin: 0 0 8px; }
+  .news li { display: flex; gap: 16px; margin-bottom: 8px; }
+  .news .when { color: var(--muted); white-space: nowrap; font-size: 0.95rem; min-width: 92px; }
+
   footer { margin-top: 56px; color: var(--muted); font-size: 0.85rem; }
 
   @media (max-width: 600px) {
@@ -90,6 +95,7 @@
     header { flex-direction: column; align-items: flex-start; gap: 18px; }
     header img { width: 130px; height: 130px; }
     .entry { flex-direction: column; gap: 0; }
+    .news li { flex-direction: column; gap: 0; }
   }
 </style>
 </head>
@@ -125,12 +131,18 @@
   I am applying to graduate programs for Fall 2027.
 </p>
 
+<h2>News</h2>
+<ul class="news">
+  <li><span class="when">Dec 17, 2026</span><span>My first-author paper <em>Latent Assembly</em> was accepted to <strong>ICLR 2027</strong>!</span></li>
+  <li><span class="when">Dec 9, 2026</span><span>Gave an oral presentation of my single-author paper on the Smallest Grammar Problem at <strong>ISAAC 2026</strong>.</span></li>
+</ul>
+
 <h2>Publications</h2>
 
 <div class="pub">
   <div class="title">Latent Assembly: Causal Discovery and Cross-Task Linking of Executable Operations in Language Models</div>
   <div class="authors"><span class="me">Y. Chen</span>, Y. Zhang, M. Feng</div>
-  <div class="venue"><span class="tag">Under review</span>2026</div>
+  <div class="venue"><span class="tag">ICLR 2027</span><em>International Conference on Learning Representations</em></div>
   <div class="plinks">
     <!-- <a href="ARXIV_URL">arXiv</a> -->
     <!-- <a href="BLOG_URL">Blog</a> -->
@@ -151,7 +163,7 @@
   <div class="authors"><span class="me">Y. Chen</span></div>
   <div class="venue"><span class="tag">ISAAC 2026</span><em>International Symposium on Algorithms and Computation</em></div>
   <div class="plinks">
-    <!-- <a href="PAPER_URL">Paper</a> -->
+    <a href="https://doi.org/10.4230/LIPIcs.ISAAC.2026.22">Paper</a>
   </div>
 </div>
 
@@ -201,6 +213,10 @@
   <div class="when">Fall 2026</div>
 </div>
 <div class="entry">
+  <div><strong>Talk</strong>, “Improved Exact Algorithms for the Smallest Grammar Problem,” ISAAC 2026</div>
+  <div class="when">Dec 2026</div>
+</div>
+<div class="entry">
   <div><strong>Talk</strong>, “Latent Assembly,” Lab for Emerging Intelligence, UC San Diego</div>
   <div class="when">Fall 2026</div>
 </div>
@@ -215,7 +231,7 @@
   Since 2017, I have played floorball as a Special Olympics Unified Sports partner.
 </p>
 
-<footer>Last updated November 2026</footer>
+<footer>Last updated December 2026</footer>
 
 </main>
 </body>
